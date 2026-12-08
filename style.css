@@ -42,15 +42,15 @@ p {
 h2 {
   color: #8c6239;
   font-size: 19px;
-  margin-top: 25px;
-  margin-bottom: 10px;
-  border-left: 4px solid #c69c6d;
-  padding-left: 10px;
+  margin-top: 28px;
+  margin-bottom: 12px;
+  text-align: center;
 }
 
 ul {
   list-style: none;
   display: flex;
+  justify-content: center;
   gap: 10px;
   flex-wrap: wrap;
 }
