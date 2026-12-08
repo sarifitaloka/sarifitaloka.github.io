@@ -94,6 +94,7 @@ img {
 input {
   width: 68%;
   padding: 11px 14px;
+  margin-bottom: 12px;
   background-color: #fcf9f4;
   color: #4a3f35;
   border: 2px solid #e6d8c3;
