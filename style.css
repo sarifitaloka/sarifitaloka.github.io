@@ -21,8 +21,8 @@ body {
   border: 1px solid #efe4d2;
   box-shadow: 0 15px 35px rgba(139, 111, 78, 0.12);
   line-height: 1.6;
+  text-align: center;
 }
-
 h1 {
   color: #6b4f3a;
   font-size: 28px;
